@@ -1,0 +1,19 @@
+{
+  "compilerOptions": {
+    "target": "ESNext",
+    "module": "ESNext",
+    "moduleResolution": "Node",
+    "strict": true,
+    "baseUrl": ".",
+    "paths": {
+      "@installers-bible/core": ["packages/core/src"],
+      "@installers-bible/ui": ["packages/ui/src"],
+      "@installers-bible/api-client": ["packages/api-client/src"],
+      "@installers-bible/content": ["packages/content/src"]
+    },
+    "jsx": "preserve",
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "resolveJsonModule": true
+  }
+}

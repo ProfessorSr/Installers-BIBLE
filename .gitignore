@@ -1,0 +1,89 @@
+# --------------------------------------------------
+# Core Node / npm
+# --------------------------------------------------
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+dist/
+build/
+*.log
+
+# --------------------------------------------------
+# Environment Variables
+# --------------------------------------------------
+.env
+.env.*
+!.env.example
+
+# --------------------------------------------------
+# Next.js
+# --------------------------------------------------
+.next/
+.cache/
+out/
+.vercel/
+
+# --------------------------------------------------
+# Supabase
+# --------------------------------------------------
+supabase/.temp/
+supabase/.branches/
+supabase/.migrations/
+.supabase/
+*.supabase
+
+# --------------------------------------------------
+# macOS
+# --------------------------------------------------
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# --------------------------------------------------
+# iOS (Swift)
+# --------------------------------------------------
+apps/mobile-ios/Pods/
+apps/mobile-ios/DerivedData/
+apps/mobile-ios/*.xcworkspace
+apps/mobile-ios/*.xcuserdata/
+apps/mobile-ios/*.xcuserstate
+apps/mobile-ios/*.lock
+apps/mobile-ios/fastlane/report.xml
+apps/mobile-ios/fastlane/Preview.html
+apps/mobile-ios/fastlane/screenshots/**/*.png
+
+# --------------------------------------------------
+# Android (Kotlin)
+# --------------------------------------------------
+apps/mobile-android/.gradle/
+apps/mobile-android/local.properties
+apps/mobile-android/.idea/
+apps/mobile-android/build/
+apps/mobile-android/app/build/
+apps/mobile-android/captures/
+
+# --------------------------------------------------
+# Editor/IDE
+# --------------------------------------------------
+.vscode/
+*.swp
+*.swo
+.idea/
+
+# --------------------------------------------------
+# Husky internal
+# --------------------------------------------------
+.husky/_
+
+# --------------------------------------------------
+# OS / Misc
+# --------------------------------------------------
+Thumbs.db
+*.bak
+
+# --------------------------------------------------
+# Lockfiles (optional — remove if you want them committed)
+# --------------------------------------------------
+package-lock.json
